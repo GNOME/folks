@@ -3,22 +3,21 @@
 # This file is distributed under the same license as the folks package.
 # Gil Forcada <gilforcada@guifi.net>, 2012, 2013, 2014.
 # Jordi Serratosa <jordis@softcatala.cat>, 2017.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: folks\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?"
-"product=folks&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-09-27 12:13+0000\n"
-"PO-Revision-Date: 2017-06-17 11:44+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/folks/issues/\n"
+"POT-Creation-Date: 2026-09-18 20:08+0000\n"
+"PO-Revision-Date: 2026-12-01 12:04+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 1.8.7.1\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: backends/bluez/bluez-backend.vala:734
 msgid ""
@@ -61,18 +60,18 @@ msgstr ""
 "S'ha produït un error durant la transferència de la llibreta d'adreces «%s» "
 "des del dispositiu Bluetooth «%s»."
 
-#: backends/bluez/bluez-persona-store.vala:791
+#: backends/bluez/bluez-persona-store.vala:792
 #, c-format
 msgid ""
 "Permission to access the address book on Bluetooth device ‘%s’ was denied by "
 "the user."
 msgstr ""
-"El permís per accedir a la llibreta d'adreces del dispositiu Bluetooth «%s» "
-"va ser denegada per l'usuari."
+"El permís per a accedir a la llibreta d'adreces del dispositiu Bluetooth «%s"
+"» va ser denegada per l'usuari."
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
-#: backends/bluez/bluez-persona-store.vala:798
+#: backends/bluez/bluez-persona-store.vala:799
 #, c-format
 msgid "An OBEX address book transfer from device ‘%s’ could not be started: %s"
 msgstr ""
@@ -81,7 +80,7 @@ msgstr ""
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
-#: backends/bluez/bluez-persona-store.vala:838
+#: backends/bluez/bluez-persona-store.vala:839
 #, c-format
 msgid "The OBEX address book transfer from device ‘%s’ failed: %s"
 msgstr ""
@@ -90,7 +89,7 @@ msgstr ""
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
-#: backends/bluez/bluez-persona-store.vala:855
+#: backends/bluez/bluez-persona-store.vala:856
 #, c-format
 msgid ""
 "Error during transfer of the address book from Bluetooth device ‘%s’: %s"
@@ -122,7 +121,7 @@ msgstr "Preferit a l'Android"
 
 #. Translators: the first parameter is an address book
 #. * URI and the second is a persona UID.
-#: backends/eds/lib/edsf-persona-store.vala:642
+#: backends/eds/lib/edsf-persona-store.vala:641
 #, c-format
 msgid "Address book ‘%s’ is offline, so contact ‘%s’ cannot be removed."
 msgstr ""
@@ -131,68 +130,68 @@ msgstr ""
 
 #. Translators: the first parameter is an address book
 #. * URI and the second is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:648
+#: backends/eds/lib/edsf-persona-store.vala:647
 #, c-format
 msgid "Permission denied to remove contact ‘%s’: %s"
-msgstr "S'ha denegat el permís per suprimir el contacte «%s»: %s"
+msgstr "S'ha denegat el permís per a suprimir el contacte «%s»: %s"
 
 #. Translators: the parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:653
+#: backends/eds/lib/edsf-persona-store.vala:652
 #, c-format
 msgid "Removing contacts isn’t supported by this persona store: %s"
 msgstr ""
-"L'eliminació dels contactes no és compatible amb este magatzem de "
+"L'eliminació dels contactes no és compatible amb aquest magatzem de "
 "contactes: %s"
 
-#: backends/eds/lib/edsf-persona-store.vala:682
+#: backends/eds/lib/edsf-persona-store.vala:681
 #, c-format
 msgid "Can’t remove contact ‘%s’: %s"
 msgstr "No s'ha pogut suprimir el contacte «%s»: %s"
 
 #. Translators: the parameter is an address book
 #. * URI.
-#: backends/eds/lib/edsf-persona-store.vala:771
-#: backends/eds/lib/edsf-persona-store.vala:964
+#: backends/eds/lib/edsf-persona-store.vala:770
+#: backends/eds/lib/edsf-persona-store.vala:963
 #, c-format
 msgid "Address book ‘%s’ is offline."
-msgstr "La llibreta d'adreces «%s» no està en línia."
+msgstr "La llibreta d'adreces «%s» no està en línia."
 
 #. Translators: the first parameter is an address
 #. * book URI and the second is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:776
-#: backends/eds/lib/edsf-persona-store.vala:969
+#: backends/eds/lib/edsf-persona-store.vala:775
+#: backends/eds/lib/edsf-persona-store.vala:968
 #, c-format
 msgid "Permission denied to open address book ‘%s’: %s"
-msgstr "S'ha denegat el permís per obrir la llibreta d'adreces «%s»: %s"
+msgstr "S'ha denegat el permís per a obrir la llibreta d'adreces «%s»: %s"
 
 #. Translators: the first parameter is an address book URI
 #. * and the second is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:809
+#: backends/eds/lib/edsf-persona-store.vala:808
 #, c-format
 msgid "Couldn’t open address book ‘%s’: %s"
 msgstr "No s'ha pogut obrir la llibreta d'adreces «%s»: %s"
 
 #. Translators: the parameteter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:877
-#: backends/eds/lib/edsf-persona-store.vala:907
+#: backends/eds/lib/edsf-persona-store.vala:876
+#: backends/eds/lib/edsf-persona-store.vala:906
 #, c-format
 msgid "Couldn’t get address book capabilities: %s"
 msgstr "No s'han pogut obtindre les capacitats de la llibreta d'adreces: %s"
 
 #. Translators: the parameter is an address book URI.
-#: backends/eds/lib/edsf-persona-store.vala:923
+#: backends/eds/lib/edsf-persona-store.vala:922
 #, c-format
 msgid "Couldn’t get view for address book ‘%s’."
 msgstr "No s'ha pogut obtindre la vista de la llibreta d'adreces «%s»."
 
 #. Translators: the first parameter is an address book URI
 #. * and the second is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:1002
+#: backends/eds/lib/edsf-persona-store.vala:1001
 #, c-format
 msgid "Couldn’t get view for address book ‘%s’: %s"
 msgstr "No s'ha pogut obtindre la vista de la llibreta d'adreces «%s»: %s"
 
-#: backends/eds/lib/edsf-persona-store.vala:1305
+#: backends/eds/lib/edsf-persona-store.vala:1313
 msgid "Creating a new contact failed due to reaching the timeout."
 msgstr ""
 "No s'ha pogut crear un contacte nou perquè s'ha esgotat el temps d'espera."
@@ -200,133 +199,133 @@ msgstr ""
 #. Translators: the parameter is the name of a property on a
 #. * contact, formatted in the normal GObject style (e.g.
 #. * lowercase with hyphens to separate words).
-#: backends/eds/lib/edsf-persona-store.vala:1419
+#: backends/eds/lib/edsf-persona-store.vala:1433
 #, c-format
 msgid "Changing the ‘%s’ property failed due to reaching the timeout."
 msgstr ""
 "No s'ha pogut canviar la propietat «%s» perquè s'ha esgotat el temps "
 "d'espera."
 
-#: backends/eds/lib/edsf-persona-store.vala:1453 folks/avatar-details.vala:63
+#: backends/eds/lib/edsf-persona-store.vala:1467 folks/avatar-details.vala:63
 msgid "Avatar is not writeable on this contact."
-msgstr "No es pot canviar l'avatar d'este contacte."
+msgstr "No es pot canviar l'avatar d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1474
+#: backends/eds/lib/edsf-persona-store.vala:1488
 #: folks/web-service-details.vala:123
 msgid "Web service addresses are not writeable on this contact."
-msgstr "No es poden canviar les adreces dels serveis web d'este contacte."
+msgstr "No es poden canviar les adreces dels serveis web d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1510 folks/url-details.vala:152
+#: backends/eds/lib/edsf-persona-store.vala:1524 folks/url-details.vala:152
 msgid "URLs are not writeable on this contact."
-msgstr "No es poden canviar els URL d'este contacte."
+msgstr "No es poden canviar els URL d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1591 folks/local-id-details.vala:64
+#: backends/eds/lib/edsf-persona-store.vala:1606 folks/local-id-details.vala:64
 msgid "Local IDs are not writeable on this contact."
-msgstr "No es poden canviar els identificadors locals d'este contacte."
+msgstr "No es poden canviar els identificadors locals d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1620
+#: backends/eds/lib/edsf-persona-store.vala:1635
 msgid "The contact cannot be marked as favourite."
 msgstr "No es pot marcar el contacte com a preferit."
 
 #. Translators: the parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:1692
+#: backends/eds/lib/edsf-persona-store.vala:1707
 #, c-format
 msgid "Can’t update avatar: %s"
 msgstr "No es pot actualitzar l'avatar: %s"
 
-#: backends/eds/lib/edsf-persona-store.vala:1703 folks/email-details.vala:120
+#: backends/eds/lib/edsf-persona-store.vala:1718 folks/email-details.vala:120
 msgid "E-mail addresses are not writeable on this contact."
-msgstr "No es poden canviar les adreces electròniques d'este contacte."
+msgstr "No es poden canviar les adreces electròniques d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1768 folks/phone-details.vala:255
+#: backends/eds/lib/edsf-persona-store.vala:1785 folks/phone-details.vala:255
 msgid "Phone numbers are not writeable on this contact."
-msgstr "No es poden canviar els números de telèfon d'este contacte."
+msgstr "No es poden canviar els números de telèfon d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1786
+#: backends/eds/lib/edsf-persona-store.vala:1803
 #: folks/postal-address-details.vala:362
 msgid "Postal addresses are not writeable on this contact."
-msgstr "No es poden canviar les adreces postals d'este contacte."
+msgstr "No es poden canviar les adreces postals d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1857 folks/name-details.vala:454
+#: backends/eds/lib/edsf-persona-store.vala:1879 folks/name-details.vala:454
 msgid "Full name is not writeable on this contact."
-msgstr "No es pot canviar el nom complet d'este contacte."
+msgstr "No es pot canviar el nom complet d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1879 folks/name-details.vala:492
+#: backends/eds/lib/edsf-persona-store.vala:1902 folks/name-details.vala:492
 msgid "Nickname is not writeable on this contact."
-msgstr "No es pot canviar el sobrenom d'este contacte."
+msgstr "No es pot canviar el sobrenom d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1901 folks/note-details.vala:139
+#: backends/eds/lib/edsf-persona-store.vala:1924 folks/note-details.vala:139
 msgid "Notes are not writeable on this contact."
-msgstr "No es poden canviar les notes d'este contacte."
+msgstr "No es poden canviar les notes d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1933 folks/birthday-details.vala:62
+#: backends/eds/lib/edsf-persona-store.vala:1956 folks/birthday-details.vala:62
 msgid "Birthday is not writeable on this contact."
-msgstr "No es pot canviar l'aniversari d'este contacte."
+msgstr "No es pot canviar l'aniversari d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:1977 folks/role-details.vala:280
+#: backends/eds/lib/edsf-persona-store.vala:2000 folks/role-details.vala:280
 msgid "Roles are not writeable on this contact."
-msgstr "No es poden canviar els rols d'este contacte."
+msgstr "No es poden canviar els rols d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:2078 folks/name-details.vala:417
+#: backends/eds/lib/edsf-persona-store.vala:2101 folks/name-details.vala:417
 msgid "Structured name is not writeable on this contact."
-msgstr "No es pot canviar el nom estructurat d'este contacte."
+msgstr "No es pot canviar el nom estructurat d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:2117 folks/im-details.vala:136
+#: backends/eds/lib/edsf-persona-store.vala:2141 folks/im-details.vala:136
 msgid "IM addresses are not writeable on this contact."
 msgstr ""
-"No es poden canviar les adreces de missatgeria instantània d'este contacte."
+"No es poden canviar les adreces de missatgeria instantània d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:2167 folks/group-details.vala:174
+#: backends/eds/lib/edsf-persona-store.vala:2196 folks/group-details.vala:174
 msgid "Groups are not writeable on this contact."
-msgstr "No es poden canviar els grups d'este contacte."
+msgstr "No es poden canviar els grups d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:2182
+#: backends/eds/lib/edsf-persona-store.vala:2211
 msgid "My Contacts is only available for Google Contacts"
 msgstr "«Els meus contactes» només està disponible pels «Contactes de Google»"
 
-#: backends/eds/lib/edsf-persona-store.vala:2253 folks/gender-details.vala:79
+#: backends/eds/lib/edsf-persona-store.vala:2282 folks/gender-details.vala:79
 msgid "Gender is not writeable on this contact."
-msgstr "No es pot canviar el gènere d'este contacte."
+msgstr "No es pot canviar el gènere d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:2291 folks/anti-linkable.vala:84
+#: backends/eds/lib/edsf-persona-store.vala:2320 folks/anti-linkable.vala:84
 msgid "Anti-links are not writeable on this contact."
-msgstr "No es poden canviar els anti-links d'este contacte."
+msgstr "No es poden canviar els anti-links d'aquest contacte."
 
-#: backends/eds/lib/edsf-persona-store.vala:2334
+#: backends/eds/lib/edsf-persona-store.vala:2363
 #: folks/location-details.vala:135
 msgid "Location is not writeable on this contact."
-msgstr "La ubicació d'este contacte és de sols-lectura."
+msgstr "La ubicació d'aquest contacte és de sols-lectura."
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2679
+#: backends/eds/lib/edsf-persona-store.vala:2709
 #, c-format
 msgid "Permission denied when creating new contact: %s"
-msgstr "S'ha denegat el permís per crear el contacte nou: %s"
+msgstr "S'ha denegat el permís per a crear el contacte nou: %s"
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2684
+#: backends/eds/lib/edsf-persona-store.vala:2714
 #, c-format
 msgid "Address book is offline and a new contact cannot be created: %s"
 msgstr ""
-"La llibreta d'adreces està fora de línia, de manera que no es pot suprimir "
-"el contacte nou: %s"
+"La llibreta d'adreces està fora de línia, de manera que no es pot crear el "
+"contacte nou: %s"
 
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error
 #. * message.
-#: backends/eds/lib/edsf-persona-store.vala:2693
+#: backends/eds/lib/edsf-persona-store.vala:2723
 #, c-format
 msgid "New contact is not writeable: %s"
 msgstr "No es pot escriure al contacte nou: %s"
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2697
+#: backends/eds/lib/edsf-persona-store.vala:2727
 #, c-format
 msgid "Invalid value in contact: %s"
 msgstr "El valor no és vàlid al contacte: %s"
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2721
+#: backends/eds/lib/edsf-persona-store.vala:2751
 #, c-format
 msgid "Unknown error adding contact: %s"
 msgstr "S'ha produït un error desconegut en afegir el contacte: %s"
@@ -334,7 +333,7 @@ msgstr "S'ha produït un error desconegut en afegir el contacte: %s"
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error
 #. * message.
-#: backends/eds/lib/edsf-persona-store.vala:2754
+#: backends/eds/lib/edsf-persona-store.vala:2784
 #, c-format
 msgid "Property ‘%s’ is not writeable: %s"
 msgstr "No es pot canviar la propietat «%s»: %s"
@@ -342,14 +341,14 @@ msgstr "No es pot canviar la propietat «%s»: %s"
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error
 #. * message.
-#: backends/eds/lib/edsf-persona-store.vala:2763
+#: backends/eds/lib/edsf-persona-store.vala:2793
 #, c-format
 msgid "Invalid value for property ‘%s’: %s"
 msgstr "El valor de la propietat «%s» no és vàlid: %s"
 
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2789
+#: backends/eds/lib/edsf-persona-store.vala:2819
 #, c-format
 msgid "Unknown error setting property ‘%s’: %s"
 msgstr ""
@@ -358,28 +357,28 @@ msgstr ""
 
 #. Translators: the first parameter is a filename, and
 #. * the second is an error message.
-#: backends/key-file/kf-persona-store.vala:234
+#: backends/key-file/kf-persona-store.vala:235
 #, c-format
 msgid "The relationship key file ‘%s’ could not be loaded: %s"
 msgstr "La relació del fitxer clau «%s» no va ser carregada: %s"
 
 #. Translators: the first parameter is a path, and the
 #. * second is an error message.
-#: backends/key-file/kf-persona-store.vala:256
+#: backends/key-file/kf-persona-store.vala:257
 #, c-format
 msgid "The relationship key file directory ‘%s’ could not be created: %s"
 msgstr "La relació del directori del fitxer clau «%s» no va ser creada: %s"
 
 #. Translators: the first parameter is a filename, and
 #. * the second is an error message.
-#: backends/key-file/kf-persona-store.vala:280
+#: backends/key-file/kf-persona-store.vala:281
 #, c-format
 msgid "The relationship key file ‘%s’ could not be created: %s"
 msgstr "La relació del fitxer clau «%s» no va ser creada: %s"
 
 #. Translators: the first parameter is a filename, the second is
 #. * an error message.
-#: backends/key-file/kf-persona-store.vala:471
+#: backends/key-file/kf-persona-store.vala:483
 #, c-format
 msgid "Could not write updated key file ‘%s’: %s"
 msgstr "No s'ha pogut escriure l'actualització del fitxer clau «%s»: %s"
@@ -389,37 +388,17 @@ msgstr "No s'ha pogut escriure l'actualització del fitxer clau «%s»: %s"
 #. * an IM address (e.g. “foo@jabber.org”), the second is
 #. * the name of a protocol (e.g. “jabber”) and the third is
 #. * an error message.
-#: backends/key-file/kf-persona.vala:174
+#: backends/key-file/kf-persona.vala:176
 #, c-format
 msgid "Invalid IM address ‘%s’ for protocol ‘%s’: %s"
 msgstr ""
 "L'adreça de missatgeria instantània «%s» pel protocol «%s» no és vàlida: %s"
 
 #. Translators: the parameter is an error message.
-#: backends/key-file/kf-persona.vala:432
+#: backends/key-file/kf-persona.vala:508
 #, c-format
 msgid "Couldn’t load data from key file: %s"
 msgstr "No s'han pogut carregar les dades del fitxer clau: %s"
-
-#. Translators: the parameter is an error message.
-#: backends/libsocialweb/lib/swf-persona-store.vala:349
-#: backends/libsocialweb/lib/swf-persona-store.vala:371
-#: backends/libsocialweb/lib/swf-persona-store.vala:392
-#, c-format
-msgid "Couldn’t prepare libsocialweb service: %s"
-msgstr "No s'ha pogut preparar el servei libsocialweb: %s"
-
-#: backends/libsocialweb/lib/swf-persona-store.vala:350
-msgid "No capabilities were found."
-msgstr "No s'han trobat capacitats."
-
-#: backends/libsocialweb/lib/swf-persona-store.vala:372
-msgid "No contacts capability was found."
-msgstr "No s'han trobat capacitats dels contactes."
-
-#: backends/libsocialweb/lib/swf-persona-store.vala:393
-msgid "Error opening contacts view."
-msgstr "S'ha produït un error en obrir la vista de contactes."
 
 #: backends/ofono/ofono-backend.vala:196
 msgid ""
@@ -430,21 +409,21 @@ msgstr ""
 "rerefons d'oFono restarà inactiu. O bé no està instal·lat, o bé no es pot "
 "iniciar el servei."
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1264
+#: backends/telepathy/lib/tpf-persona-store.vala:1263
 msgid "Telepathy contacts representing the local user may not be removed."
 msgstr ""
 "No s'haurien de suprimir els contactes del Telepathy que representen "
 "l'usuari local."
 
 #. Translators: the parameter is an error message.
-#: backends/telepathy/lib/tpf-persona-store.vala:1275
+#: backends/telepathy/lib/tpf-persona-store.vala:1274
 #, c-format
 msgid "Failed to remove a persona from store: %s"
 msgstr "No s'ha pogut suprimir un contacte del magatzem: %s"
 
 #. Translators: the first two parameters are store identifiers and
 #. * the third is a contact identifier.
-#: backends/telepathy/lib/tpf-persona-store.vala:1310
+#: backends/telepathy/lib/tpf-persona-store.vala:1309
 #, c-format
 msgid ""
 "Persona store (%s, %s) requires the following details:\n"
@@ -453,20 +432,20 @@ msgstr ""
 "El magatzem de contactes (%s, %s) requereix les dades següents:\n"
 "    contacte (proporcionat per: «%s»)\n"
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1325
+#: backends/telepathy/lib/tpf-persona-store.vala:1324
 msgid "Cannot create a new Telepathy contact while offline."
 msgstr ""
 "No es poden crear contactes nous del Telepathy mentre s'està fora de línia."
 
 #. Translators: the parameter is an error message.
-#: backends/telepathy/lib/tpf-persona-store.vala:1343
+#: backends/telepathy/lib/tpf-persona-store.vala:1342
 #, c-format
 msgid "Failed to add a persona from details: %s"
 msgstr "No s'ha pogut afegir el contacte a partir de les dades: %s"
 
 #. Translators: "telepathy-logger" is the name of an application,
 #. * and should not be translated.
-#: backends/telepathy/lib/tpf-persona-store.vala:1363
+#: backends/telepathy/lib/tpf-persona-store.vala:1362
 msgid ""
 "Failed to change favorite without a connection to the telepathy-logger "
 "service."
@@ -474,7 +453,7 @@ msgstr ""
 "No s'ha pogut canviar un preferit sense una connexió al servei «telepathy-"
 "logger»."
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1369
+#: backends/telepathy/lib/tpf-persona-store.vala:1368
 msgid ""
 "Failed to change favorite status of Telepathy Persona because it has no "
 "attached TpContact."
@@ -483,25 +462,25 @@ msgstr ""
 "no té cap TpContact associat."
 
 #. Translators: the parameter is a contact identifier.
-#: backends/telepathy/lib/tpf-persona-store.vala:1387
+#: backends/telepathy/lib/tpf-persona-store.vala:1386
 #, c-format
 msgid "Failed to change favorite status for Telepathy contact ‘%s’."
 msgstr ""
 "No s'ha pogut canviar l'estat de preferit del contacte del Telepathy «%s»."
 
 #. Translators: the parameter is an error message.
-#: backends/telepathy/lib/tpf-persona-store.vala:1419
+#: backends/telepathy/lib/tpf-persona-store.vala:1418
 #, c-format
 msgid "Failed to change contact’s alias: %s"
 msgstr "No s'ha pogut canviar l'àlies del contacte: %s"
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1500
+#: backends/telepathy/lib/tpf-persona-store.vala:1499
 msgid "Extended information may only be set on the user’s Telepathy contact."
 msgstr ""
 "És possible que la informació ampliada només s'afija al contacte del "
 "Telepathy de l'usuari."
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1529
+#: backends/telepathy/lib/tpf-persona-store.vala:1528
 msgid ""
 "Extended information cannot be written because the store is disconnected."
 msgstr ""
@@ -524,19 +503,9 @@ msgstr "No s'ha pogut canviar l'afiliació del grup: %s"
 msgid "Account is offline."
 msgstr "El compte està fora de línia."
 
-#. Translators: the first parameter is the unknown key that
-#. * was received with the details params, and the second
-#. * identifies the persona store.
-#: backends/tracker/lib/trf-persona-store.vala:743
-#, c-format
-msgid "Unrecognized parameter ‘%s’ passed to persona store ‘%s’."
-msgstr ""
-"No s'ha reconegut el paràmetre «%s» que s'ha passat al magatzem de contactes "
-"«%s»."
-
 #: folks/alias-details.vala:61
 msgid "Alias is not writeable on this contact."
-msgstr "Este contacte no permet canviar l'àlies."
+msgstr "Aquest contacte no permet canviar l'àlies."
 
 #. Translators: the first parameter is a folder path and the second
 #. * is an error message.
@@ -569,23 +538,23 @@ msgstr "No s'ha pogut obtindre el tipus de contingut per «%s»."
 #: folks/birthday-details.vala:93
 msgid "Birthday event ID is not writeable on this contact."
 msgstr ""
-"En este compte no es permet canviar l'identificador de l'esdeveniment "
+"En aquest contacte no es permet canviar l'identificador de l'esdeveniment "
 "d'aniversari."
 
 #: folks/extended-info.vala:133 folks/extended-info.vala:149
 msgid "Extended fields are not writeable on this contact."
-msgstr "En este contacte no es poden escriure els camps ampliats."
+msgstr "En aquest contacte no es poden escriure els camps ampliats."
 
 #: folks/favourite-details.vala:58
 msgid "Favorite status is not writeable on this contact."
-msgstr "En este contacte no es permet canviar l'estat de preferit."
+msgstr "En aquest contacte no es permet canviar l'estat de preferit."
 
 #. Translators: the parameter is an IM address.
 #: folks/im-details.vala:178 folks/im-details.vala:192
 #: folks/im-details.vala:214 folks/im-details.vala:241
 #, c-format
 msgid "The IM address ‘%s’ could not be understood."
-msgstr "No s'ha pogut reconèixer l'adreça de missatgeria instantània «%s»."
+msgstr "No s'ha pogut reconéixer l'adreça de missatgeria instantània «%s»."
 
 #. Translators: the first parameter is a persona store identifier
 #. * and the second is an error message.
@@ -609,11 +578,17 @@ msgstr ""
 "No s'ha pogut afegir el contacte a l'identificador del magatzem de contactes "
 "«%s»: %s"
 
-#: folks/individual-aggregator.vala:2139
-msgid "Can’t link personas with no primary store."
-msgstr "No es poden enllaçar contactes que no tinguen un magatzem primari."
+#: folks/individual-aggregator.vala:2169
+msgid "Anti-links can’t be removed between personas being linked."
+msgstr ""
+"Els anti-links no es poden suprimir entre persones o contactes que s'estan "
+"enllaçant."
 
-#: folks/individual-aggregator.vala:2140 folks/individual-aggregator.vala:2471
+#: folks/individual-aggregator.vala:2493
+msgid "Can’t add personas with no primary store."
+msgstr "No es poden afegir contactes que no tinguen magatzem primari."
+
+#: folks/individual-aggregator.vala:2494
 #, c-format
 msgid ""
 "Persona store ‘%s:%s’ is configured as primary, but could not be found or "
@@ -622,35 +597,25 @@ msgstr ""
 "El magatzem de contactes «%s:%s» està configurat com a primari, però no s'ha "
 "pogut trobar o carregar."
 
-#: folks/individual-aggregator.vala:2141 folks/individual-aggregator.vala:2472
+#: folks/individual-aggregator.vala:2495
 #, c-format
 msgid ""
 "Check the relevant service is running, or change the default store in that "
 "service or using the ‘%s’ GSettings key."
 msgstr ""
-"Comproveu que el servei estiga funcionant, o canvieu el magatzem per "
-"defecte d'este servei o utilitzeu la clau del GSettings «%s»."
+"Comproveu que el servei estiga funcionant, o canvieu el magatzem per defecte "
+"d'aquest servei o utilitzeu la clau del GSettings «%s»."
 
-#: folks/individual-aggregator.vala:2173
-msgid "Anti-links can’t be removed between personas being linked."
-msgstr ""
-"Els anti-links no es poden suprimir entre persones o contactes que s'estan "
-"enllaçant."
-
-#: folks/individual-aggregator.vala:2470
-msgid "Can’t add personas with no primary store."
-msgstr "No es poden afegir contactes que no tinguen magatzem primari."
-
-#: folks/individual-aggregator.vala:2481
+#: folks/individual-aggregator.vala:2504
 #, c-format
 msgid "Can’t write to requested property (‘%s’) of the writeable store."
 msgstr ""
 "No es pot escriure la propietat sol·licitada («%s») del magatzem "
 "d'escriptura."
 
-#: folks/individual.vala:217 folks/individual.vala:403
-#: folks/individual.vala:512 folks/individual.vala:763
-#: folks/individual.vala:841 folks/individual.vala:1059
+#: folks/individual.vala:217 folks/individual.vala:404
+#: folks/individual.vala:513 folks/individual.vala:764
+#: folks/individual.vala:842 folks/individual.vala:1060
 #, c-format
 msgid "Failed to change property ‘%s’: No suitable personas were found."
 msgstr ""
@@ -660,7 +625,7 @@ msgstr ""
 #. Translators: This is the default name for an Individual
 #. * when displayed in the UI if no personal details are available
 #. * for them.
-#: folks/individual.vala:2072
+#: folks/individual.vala:2110
 msgid "Unnamed Person"
 msgstr "Persona sense nom"
 
@@ -701,7 +666,7 @@ msgstr "Persona sense nom"
 #. *
 #. * If you need additional placeholders with other information or
 #. * punctuation, please file a bug against libfolks:
-#. *   https://bugzilla.gnome.org/enter_bug.cgi?product=folks
+#. *   https://gitlab.gnome.org/GNOME/folks/issues
 #.
 #: folks/name-details.vala:268
 msgid "%g%t%m%t%f"
@@ -717,8 +682,8 @@ msgid ""
 "linking data in). The type ID of the store may optionally be prepended, "
 "separated by a colon. For example: ‘eds:system-address-book’ or ‘key-file’."
 msgstr ""
-"L'identificador del magatzem de contactes que el folks hauria d'utilitzar "
-"com a primari (p. ex. per guardar-hi dades de contactes enllaçats). Com a "
+"L'identificador del magatzem de contactes que el Folks hauria d'utilitzar "
+"com a primari (p. ex. per a guardar-hi dades de contactes enllaçats). Com a "
 "opció, es pot afegir al principi el tipus d'identificador del magatzem, "
 "separat per dos punts. Per exemple: «eds:system-address-book» o «key-file»."
 
@@ -738,7 +703,7 @@ msgstr "Es desconeix l'estat"
 
 #: folks/presence-details.vala:173
 msgid "Offline"
-msgstr "Fora de línia"
+msgstr "Fora de línia"
 
 #: folks/presence-details.vala:177
 msgid "Error"
@@ -802,7 +767,7 @@ msgid ""
 "not be found or was not recognized."
 msgstr ""
 "No s'ha pogut carregar el fitxer de llista d'amics del Pidgin «%s»: no s'ha "
-"pogut trobar l'element arrel o no s'ha pogut reconèixer."
+"pogut trobar l'element arrel o no s'ha pogut reconéixer."
 
 #. Translators: the first parameter is the number of buddies which
 #. * were successfully imported, and the second is a filename.
@@ -811,7 +776,7 @@ msgstr ""
 msgid "Imported %u buddy from ‘%s’."
 msgid_plural "Imported %u buddies from ‘%s’."
 msgstr[0] "S'ha importat %u amic de «%s»."
-msgstr[1] "S'ha importat %u amics de «%s»."
+msgstr[1] "S'han importat %u amics de «%s»."
 
 #. Translators: the first parameter is a persona identifier,
 #. * and the second is an error message.
@@ -872,7 +837,7 @@ msgstr "— importació d'informació de metacontactes a la libfolks"
 #: tools/import.vala:68
 #, c-format
 msgid "Couldn’t parse command line options: %s"
-msgstr "No s'han pogut analitzar les opcions de línia d'ordes: %s"
+msgstr "No s'han pogut analitzar les opcions de línia d'ordres: %s"
 
 #. Translators: the parameter is an error message.
 #: tools/import.vala:109
@@ -884,14 +849,14 @@ msgstr "No s'han pogut carregar els rerefons: %s"
 #: tools/import.vala:120
 #, c-format
 msgid "Couldn’t load the ‘%s’ backend."
-msgstr "No s'ha pogut carregar el «%s» del rerefons."
+msgstr "No s'ha pogut carregar el rerefons «%s»."
 
 #. Translators: the first parameter is a backend identifier and the
 #. * second parameter is an error message.
 #: tools/import.vala:133
 #, c-format
 msgid "Couldn’t prepare the ‘%s’ backend: %s"
-msgstr "No s'ha pogut preparar el «%s» del rerefons: %s"
+msgstr "No s'ha pogut preparar el rerefons «%s»: %s"
 
 #. Translators: the parameter is a backend identifier.
 #: tools/import.vala:146
