@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: folks\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/folks/issues/\n"
 "POT-Creation-Date: 2026-09-18 20:08+0000\n"
-"PO-Revision-Date: 2026-12-01 12:04+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -66,8 +66,8 @@ msgid ""
 "Permission to access the address book on Bluetooth device ‘%s’ was denied by "
 "the user."
 msgstr ""
-"El permís per a accedir a la llibreta d'adreces del dispositiu Bluetooth «%s"
-"» va ser denegada per l'usuari."
+"El permís per a accedir a la llibreta d'adreces del dispositiu Bluetooth "
+"«%s» va ser denegada per l'usuari."
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
@@ -140,8 +140,8 @@ msgstr "S'ha denegat el permís per a suprimir el contacte «%s»: %s"
 #, c-format
 msgid "Removing contacts isn’t supported by this persona store: %s"
 msgstr ""
-"L'eliminació dels contactes no és compatible amb aquest magatzem de "
-"contactes: %s"
+"L'eliminació dels contactes no és compatible amb este magatzem de contactes: "
+"%s"
 
 #: backends/eds/lib/edsf-persona-store.vala:681
 #, c-format
@@ -208,20 +208,20 @@ msgstr ""
 
 #: backends/eds/lib/edsf-persona-store.vala:1467 folks/avatar-details.vala:63
 msgid "Avatar is not writeable on this contact."
-msgstr "No es pot canviar l'avatar d'aquest contacte."
+msgstr "No es pot canviar l'avatar d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1488
 #: folks/web-service-details.vala:123
 msgid "Web service addresses are not writeable on this contact."
-msgstr "No es poden canviar les adreces dels serveis web d'aquest contacte."
+msgstr "No es poden canviar les adreces dels serveis web d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1524 folks/url-details.vala:152
 msgid "URLs are not writeable on this contact."
-msgstr "No es poden canviar els URL d'aquest contacte."
+msgstr "No es poden canviar els URL d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1606 folks/local-id-details.vala:64
 msgid "Local IDs are not writeable on this contact."
-msgstr "No es poden canviar els identificadors locals d'aquest contacte."
+msgstr "No es poden canviar els identificadors locals d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1635
 msgid "The contact cannot be marked as favourite."
@@ -235,49 +235,49 @@ msgstr "No es pot actualitzar l'avatar: %s"
 
 #: backends/eds/lib/edsf-persona-store.vala:1718 folks/email-details.vala:120
 msgid "E-mail addresses are not writeable on this contact."
-msgstr "No es poden canviar les adreces electròniques d'aquest contacte."
+msgstr "No es poden canviar les adreces electròniques d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1785 folks/phone-details.vala:255
 msgid "Phone numbers are not writeable on this contact."
-msgstr "No es poden canviar els números de telèfon d'aquest contacte."
+msgstr "No es poden canviar els números de telèfon d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1803
 #: folks/postal-address-details.vala:362
 msgid "Postal addresses are not writeable on this contact."
-msgstr "No es poden canviar les adreces postals d'aquest contacte."
+msgstr "No es poden canviar les adreces postals d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1879 folks/name-details.vala:454
 msgid "Full name is not writeable on this contact."
-msgstr "No es pot canviar el nom complet d'aquest contacte."
+msgstr "No es pot canviar el nom complet d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1902 folks/name-details.vala:492
 msgid "Nickname is not writeable on this contact."
-msgstr "No es pot canviar el sobrenom d'aquest contacte."
+msgstr "No es pot canviar el sobrenom d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1924 folks/note-details.vala:139
 msgid "Notes are not writeable on this contact."
-msgstr "No es poden canviar les notes d'aquest contacte."
+msgstr "No es poden canviar les notes d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:1956 folks/birthday-details.vala:62
 msgid "Birthday is not writeable on this contact."
-msgstr "No es pot canviar l'aniversari d'aquest contacte."
+msgstr "No es pot canviar l'aniversari d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2000 folks/role-details.vala:280
 msgid "Roles are not writeable on this contact."
-msgstr "No es poden canviar els rols d'aquest contacte."
+msgstr "No es poden canviar els rols d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2101 folks/name-details.vala:417
 msgid "Structured name is not writeable on this contact."
-msgstr "No es pot canviar el nom estructurat d'aquest contacte."
+msgstr "No es pot canviar el nom estructurat d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2141 folks/im-details.vala:136
 msgid "IM addresses are not writeable on this contact."
 msgstr ""
-"No es poden canviar les adreces de missatgeria instantània d'aquest contacte."
+"No es poden canviar les adreces de missatgeria instantània d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2196 folks/group-details.vala:174
 msgid "Groups are not writeable on this contact."
-msgstr "No es poden canviar els grups d'aquest contacte."
+msgstr "No es poden canviar els grups d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2211
 msgid "My Contacts is only available for Google Contacts"
@@ -285,16 +285,16 @@ msgstr "«Els meus contactes» només està disponible pels «Contactes de Googl
 
 #: backends/eds/lib/edsf-persona-store.vala:2282 folks/gender-details.vala:79
 msgid "Gender is not writeable on this contact."
-msgstr "No es pot canviar el gènere d'aquest contacte."
+msgstr "No es pot canviar el gènere d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2320 folks/anti-linkable.vala:84
 msgid "Anti-links are not writeable on this contact."
-msgstr "No es poden canviar els anti-links d'aquest contacte."
+msgstr "No es poden canviar els anti-links d'este contacte."
 
 #: backends/eds/lib/edsf-persona-store.vala:2363
 #: folks/location-details.vala:135
 msgid "Location is not writeable on this contact."
-msgstr "La ubicació d'aquest contacte és de sols-lectura."
+msgstr "La ubicació d'este contacte és de sols-lectura."
 
 #. Translators: the first parameter is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:2709
@@ -505,7 +505,7 @@ msgstr "El compte està fora de línia."
 
 #: folks/alias-details.vala:61
 msgid "Alias is not writeable on this contact."
-msgstr "Aquest contacte no permet canviar l'àlies."
+msgstr "Este contacte no permet canviar l'àlies."
 
 #. Translators: the first parameter is a folder path and the second
 #. * is an error message.
@@ -538,16 +538,16 @@ msgstr "No s'ha pogut obtindre el tipus de contingut per «%s»."
 #: folks/birthday-details.vala:93
 msgid "Birthday event ID is not writeable on this contact."
 msgstr ""
-"En aquest contacte no es permet canviar l'identificador de l'esdeveniment "
+"En este contacte no es permet canviar l'identificador de l'esdeveniment "
 "d'aniversari."
 
 #: folks/extended-info.vala:133 folks/extended-info.vala:149
 msgid "Extended fields are not writeable on this contact."
-msgstr "En aquest contacte no es poden escriure els camps ampliats."
+msgstr "En este contacte no es poden escriure els camps ampliats."
 
 #: folks/favourite-details.vala:58
 msgid "Favorite status is not writeable on this contact."
-msgstr "En aquest contacte no es permet canviar l'estat de preferit."
+msgstr "En este contacte no es permet canviar l'estat de preferit."
 
 #. Translators: the parameter is an IM address.
 #: folks/im-details.vala:178 folks/im-details.vala:192
@@ -604,7 +604,7 @@ msgid ""
 "service or using the ‘%s’ GSettings key."
 msgstr ""
 "Comproveu que el servei estiga funcionant, o canvieu el magatzem per defecte "
-"d'aquest servei o utilitzeu la clau del GSettings «%s»."
+"d'este servei o utilitzeu la clau del GSettings «%s»."
 
 #: folks/individual-aggregator.vala:2504
 #, c-format
