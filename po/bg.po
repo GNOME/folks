@@ -24,7 +24,7 @@ msgid ""
 "Either your BlueZ installation is too old (only version 5 is supported) or "
 "the service can’t be started."
 msgstr ""
-"Не е стартирано управлението на обекти по BlueZ 5, затова BlueZ е недосъпен. "
+"Не е стартирано управлението на обекти по BlueZ 5, затова BlueZ е недостъпен. "
 "Или инсталираната версия на BlueZ е прекалено стара (минимално поддържаната "
 "версия е 5), или услугите за BlueZ не може да се стартират."
 
@@ -190,7 +190,7 @@ msgstr "Неуспешна смяна на свойството „%s“ пор�
 
 #: backends/eds/lib/edsf-persona-store.vala:1455 folks/avatar-details.vala:63
 msgid "Avatar is not writeable on this contact."
-msgstr "Не може да смeните аватара на този контакт."
+msgstr "Не може да смените аватара на този контакт."
 
 #: backends/eds/lib/edsf-persona-store.vala:1476
 #: folks/web-service-details.vala:123
@@ -276,7 +276,7 @@ msgstr ""
 #: backends/eds/lib/edsf-persona-store.vala:2339
 #: folks/location-details.vala:135
 msgid "Location is not writeable on this contact."
-msgstr "Не може да смeните местоположението на този контакт."
+msgstr "Не може да смените местоположението на този контакт."
 
 #. Translators: the first parameter is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:2685
@@ -654,7 +654,7 @@ msgid ""
 "linking data in). The type ID of the store may optionally be prepended, "
 "separated by a colon. For example: ‘eds:system-address-book’ or ‘key-file’."
 msgstr ""
-"Идентификаторът на хранилището за оригинални контакти, коeто да се зададе за "
+"Идентификаторът на хранилището за оригинални контакти, което да се зададе за "
 "основно (т.е. в което да се съхраняват данните за връзките на контактите). "
 "Идентификаторът на вида на хранилището е незадължителен и може да бъде "
 "добавен отпред с разделител „:“, напр. „eds:system-address-book“ или „key-"
@@ -830,7 +830,7 @@ msgstr "Модулът за хранилище „%s“ не може да се 
 #, c-format
 msgid "Couldn’t load the ‘%s’ backend’s persona store."
 msgstr ""
-"Хранилището за оригинални контакти на модула за хранилище „%s“ не може да сe "
+"Хранилището за оригинални контакти на модула за хранилище „%s“ не може да се "
 "зареди."
 
 #. Translators: the first parameter is a backend identifier and the
