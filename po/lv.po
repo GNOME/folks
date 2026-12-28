@@ -4,21 +4,22 @@
 #
 # Arvis Lacis <arvis.lacis@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2012, 2013, 2014, 2015, 2016, 2024 Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: folks master\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/folks/issues\n"
-"POT-Creation-Date: 2022-07-25 13:40+0000\n"
-"PO-Revision-Date: 2024-03-08 21:20+0200\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/folks/issues/\n"
+"POT-Creation-Date: 2026-09-18 20:08+0000\n"
+"PO-Revision-Date: 2026-12-21 21:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 23.08.1\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: backends/bluez/bluez-backend.vala:734
 msgid ""
@@ -26,7 +27,7 @@ msgid ""
 "Either your BlueZ installation is too old (only version 5 is supported) or "
 "the service can’t be started."
 msgstr ""
-"Pašlaik darbojas BlueZ 5 objektu pārvaldnieks, tāpēc BlueZ aizmugure būs "
+"Nedarbojas BlueZ 5 objektu pārvaldnieks, tāpēc BlueZ aizmugursistēma būs "
 "neaktīva. Vai nu jūsu BlueZ instalācija ir pārāk veca (ir atbalstīta tikai "
 "5. versija), vai arī pakalpojumu nevar palaist."
 
@@ -36,7 +37,7 @@ msgid ""
 "are installed."
 msgstr ""
 "Kļūda, savienojoties ar OBEX pārsūtīšanas dēmonu, izmantojot D-Bus. "
-"Pārliecinieties, ka ir uzinstalēti BlueZ un obexd."
+"Pārliecinieties, ka ir instalēti BlueZ un obexd."
 
 #. Translators: the parameter is an error message.
 #: backends/bluez/bluez-persona-store.vala:385
@@ -54,41 +55,41 @@ msgstr "Kļūda, lasot pārsūtīto adrešu grāmatas datni — %s"
 #, c-format
 msgid ""
 "Error during transfer of the address book ‘%s’ from Bluetooth device ‘%s’."
-msgstr "Kļūda, pārsūtot adrešu grāmatu “%s” no Bluetooth ierīces “%s”."
+msgstr "Kļūda, pārsūtot adrešu grāmatu „%s” no Bluetooth ierīces „%s”."
 
-#: backends/bluez/bluez-persona-store.vala:791
+#: backends/bluez/bluez-persona-store.vala:792
 #, c-format
 msgid ""
 "Permission to access the address book on Bluetooth device ‘%s’ was denied by "
 "the user."
-msgstr "Lietotājs liedza piekļuvi adrešu grāmatai uz “%s” Bluetooth ierīces."
+msgstr "Lietotājs liedza piekļuvi adrešu grāmatai Bluetooth ierīcē „%s”."
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
-#: backends/bluez/bluez-persona-store.vala:798
+#: backends/bluez/bluez-persona-store.vala:799
 #, c-format
 msgid "An OBEX address book transfer from device ‘%s’ could not be started: %s"
-msgstr "Nevarēja sākt OBEX adrešu grāmatas pārsūtīšanu no ierīces “%s” — %s"
+msgstr "Nevarēja sākt OBEX adrešu grāmatas pārsūtīšanu no ierīces „%s” — %s"
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
-#: backends/bluez/bluez-persona-store.vala:838
+#: backends/bluez/bluez-persona-store.vala:839
 #, c-format
 msgid "The OBEX address book transfer from device ‘%s’ failed: %s"
-msgstr "Neizdevās veikt OBEX adrešu grāmatas pārsūtīšanu no ierīces “%s” — %s"
+msgstr "Neizdevās veikt OBEX adrešu grāmatas pārsūtīšanu no ierīces „%s” — %s"
 
 #. Translators: the first parameter is a Bluetooth device
 #. * alias, and the second is an error message.
-#: backends/bluez/bluez-persona-store.vala:855
+#: backends/bluez/bluez-persona-store.vala:856
 #, c-format
 msgid ""
 "Error during transfer of the address book from Bluetooth device ‘%s’: %s"
-msgstr "Kļūda, pārsūtot adrešu grāmatu no “%s” Bluetooth ierīces — %s"
+msgstr "Kļūda, pārsūtot adrešu grāmatu no „%s” Bluetooth ierīces — %s"
 
 #: backends/bluez/bluez-persona-store.vala:1073
 #, c-format
 msgid "Bluetooth device ‘%s’ disappeared during address book transfer."
-msgstr "Pārsūtot adrešu grāmatu, pazuda “%s” Bluetooth ierīce."
+msgstr "Pārsūtot adrešu grāmatu, pazuda „%s” Bluetooth ierīce."
 
 #. The timeout after which we consider a property change to have failed if we
 #. * haven't received a property change notification for it.
@@ -110,25 +111,25 @@ msgstr "Atzīmēts Android"
 #: backends/eds/lib/edsf-persona-store.vala:641
 #, c-format
 msgid "Address book ‘%s’ is offline, so contact ‘%s’ cannot be removed."
-msgstr "Adrešu grāmata “%s” ir bezsaistē, tādēļ kontaktu “%s” nevar izņemt."
+msgstr "Adrešu grāmata „%s” ir bezsaistē, tādēļ kontaktu „%s” nevar noņemt."
 
 #. Translators: the first parameter is an address book
 #. * URI and the second is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:647
 #, c-format
 msgid "Permission denied to remove contact ‘%s’: %s"
-msgstr "Piekļuve liegta, lai izņemtu kontaktu “%s” — %s"
+msgstr "Atļauja liegta noņemt kontaktu „%s” — %s"
 
 #. Translators: the parameter is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:652
 #, c-format
 msgid "Removing contacts isn’t supported by this persona store: %s"
-msgstr "Kontaktu izņemšana nav atbalstīta šai personu krātuvei — %s"
+msgstr "Šajā personu krātuvē kontaktu noņemšana nav atbalstīta — %s"
 
 #: backends/eds/lib/edsf-persona-store.vala:681
 #, c-format
 msgid "Can’t remove contact ‘%s’: %s"
-msgstr "Nevar izņemt kontaktu “%s” — %s"
+msgstr "Nevar noņemt kontaktu „%s” — %s"
 
 #. Translators: the parameter is an address book
 #. * URI.
@@ -136,7 +137,7 @@ msgstr "Nevar izņemt kontaktu “%s” — %s"
 #: backends/eds/lib/edsf-persona-store.vala:963
 #, c-format
 msgid "Address book ‘%s’ is offline."
-msgstr "Adrešu grāmata “%s” ir bezsaistē."
+msgstr "Adrešu grāmata „%s” ir bezsaistē."
 
 #. Translators: the first parameter is an address
 #. * book URI and the second is an error message.
@@ -144,14 +145,14 @@ msgstr "Adrešu grāmata “%s” ir bezsaistē."
 #: backends/eds/lib/edsf-persona-store.vala:968
 #, c-format
 msgid "Permission denied to open address book ‘%s’: %s"
-msgstr "Liegta piekļuve atvērt adrešu grāmatu “%s” — %s"
+msgstr "Atļauja liegta atvērt adrešu grāmatu „%s” — %s"
 
 #. Translators: the first parameter is an address book URI
 #. * and the second is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:808
 #, c-format
 msgid "Couldn’t open address book ‘%s’: %s"
-msgstr "Neizdevās atvērt adrešu grāmatu “%s” — %s"
+msgstr "Neizdevās atvērt adrešu grāmatu „%s” — %s"
 
 #. Translators: the parameteter is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:876
@@ -164,144 +165,144 @@ msgstr "Nevarēja saņemt adrešu grāmatas iespējas — %s"
 #: backends/eds/lib/edsf-persona-store.vala:922
 #, c-format
 msgid "Couldn’t get view for address book ‘%s’."
-msgstr "Neizdevās iegūt skatu adrešu grāmatai “%s”."
+msgstr "Neizdevās iegūt skatu adrešu grāmatai „%s”."
 
 #. Translators: the first parameter is an address book URI
 #. * and the second is an error message.
 #: backends/eds/lib/edsf-persona-store.vala:1001
 #, c-format
 msgid "Couldn’t get view for address book ‘%s’: %s"
-msgstr "Neizdevās iegūt skatu adrešu grāmatai “%s” — %s"
+msgstr "Neizdevās iegūt skatu adrešu grāmatai „%s” — %s"
 
-#: backends/eds/lib/edsf-persona-store.vala:1307
+#: backends/eds/lib/edsf-persona-store.vala:1313
 msgid "Creating a new contact failed due to reaching the timeout."
 msgstr "Neizdevās izveidot jaunu kontaktu, jo iestājās noildze."
 
 #. Translators: the parameter is the name of a property on a
 #. * contact, formatted in the normal GObject style (e.g.
 #. * lowercase with hyphens to separate words).
-#: backends/eds/lib/edsf-persona-store.vala:1421
+#: backends/eds/lib/edsf-persona-store.vala:1433
 #, c-format
 msgid "Changing the ‘%s’ property failed due to reaching the timeout."
-msgstr "Neizdevās izmainīt “%s” īpašību, jo tika sasniegts taimauts."
+msgstr "Neizdevās mainīt īpašību „%s”, jo iestājās noildze."
 
-#: backends/eds/lib/edsf-persona-store.vala:1455 folks/avatar-details.vala:63
+#: backends/eds/lib/edsf-persona-store.vala:1467 folks/avatar-details.vala:63
 msgid "Avatar is not writeable on this contact."
-msgstr "Iemiesojums nav rakstāms šim kontaktam."
+msgstr "Šim kontaktam avatārs nav rakstāms."
 
-#: backends/eds/lib/edsf-persona-store.vala:1476
+#: backends/eds/lib/edsf-persona-store.vala:1488
 #: folks/web-service-details.vala:123
 msgid "Web service addresses are not writeable on this contact."
-msgstr "Tīkla servisu adreses nav rakstāmas šim kontaktam."
+msgstr "Tīmekļa pakalpojumu adreses nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1512 folks/url-details.vala:152
+#: backends/eds/lib/edsf-persona-store.vala:1524 folks/url-details.vala:152
 msgid "URLs are not writeable on this contact."
 msgstr "URL saites nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1594 folks/local-id-details.vala:64
+#: backends/eds/lib/edsf-persona-store.vala:1606 folks/local-id-details.vala:64
 msgid "Local IDs are not writeable on this contact."
 msgstr "Lokālie ID nav rakstāmi šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1623
+#: backends/eds/lib/edsf-persona-store.vala:1635
 msgid "The contact cannot be marked as favourite."
 msgstr "Šo kontaktu nevar atzīmēt kā iecienītu."
 
 #. Translators: the parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:1695
+#: backends/eds/lib/edsf-persona-store.vala:1707
 #, c-format
 msgid "Can’t update avatar: %s"
-msgstr "Nevar atjaunināt iemiesojumu — %s"
+msgstr "Nevar atjaunināt avatāru — %s"
 
-#: backends/eds/lib/edsf-persona-store.vala:1706 folks/email-details.vala:120
+#: backends/eds/lib/edsf-persona-store.vala:1718 folks/email-details.vala:120
 msgid "E-mail addresses are not writeable on this contact."
 msgstr "E-pasta adreses nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1773 folks/phone-details.vala:255
+#: backends/eds/lib/edsf-persona-store.vala:1785 folks/phone-details.vala:255
 msgid "Phone numbers are not writeable on this contact."
 msgstr "Tālruņa numuri nav rakstāmi šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1791
+#: backends/eds/lib/edsf-persona-store.vala:1803
 #: folks/postal-address-details.vala:362
 msgid "Postal addresses are not writeable on this contact."
 msgstr "Pasta adreses nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1862 folks/name-details.vala:454
+#: backends/eds/lib/edsf-persona-store.vala:1879 folks/name-details.vala:454
 msgid "Full name is not writeable on this contact."
 msgstr "Pilns vārds nav rakstāms šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1884 folks/name-details.vala:492
+#: backends/eds/lib/edsf-persona-store.vala:1902 folks/name-details.vala:492
 msgid "Nickname is not writeable on this contact."
 msgstr "Segvārds nav rakstāms šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1906 folks/note-details.vala:139
+#: backends/eds/lib/edsf-persona-store.vala:1924 folks/note-details.vala:139
 msgid "Notes are not writeable on this contact."
 msgstr "Piezīmes nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1938 folks/birthday-details.vala:62
+#: backends/eds/lib/edsf-persona-store.vala:1956 folks/birthday-details.vala:62
 msgid "Birthday is not writeable on this contact."
 msgstr "Dzimšanas diena nav rakstāma šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:1982 folks/role-details.vala:280
+#: backends/eds/lib/edsf-persona-store.vala:2000 folks/role-details.vala:280
 msgid "Roles are not writeable on this contact."
 msgstr "Lomas nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:2083 folks/name-details.vala:417
+#: backends/eds/lib/edsf-persona-store.vala:2101 folks/name-details.vala:417
 msgid "Structured name is not writeable on this contact."
 msgstr "Strukturētais vārds nav rakstāms šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:2122 folks/im-details.vala:136
+#: backends/eds/lib/edsf-persona-store.vala:2141 folks/im-details.vala:136
 msgid "IM addresses are not writeable on this contact."
 msgstr "TZ adreses nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:2172 folks/group-details.vala:174
+#: backends/eds/lib/edsf-persona-store.vala:2196 folks/group-details.vala:174
 msgid "Groups are not writeable on this contact."
 msgstr "Grupas nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:2187
+#: backends/eds/lib/edsf-persona-store.vala:2211
 msgid "My Contacts is only available for Google Contacts"
 msgstr "Mani kontakti ir pieejami tikai Google kontaktiem"
 
-#: backends/eds/lib/edsf-persona-store.vala:2258 folks/gender-details.vala:79
+#: backends/eds/lib/edsf-persona-store.vala:2282 folks/gender-details.vala:79
 msgid "Gender is not writeable on this contact."
 msgstr "Dzimums nav rakstāms šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:2296 folks/anti-linkable.vala:84
+#: backends/eds/lib/edsf-persona-store.vala:2320 folks/anti-linkable.vala:84
 msgid "Anti-links are not writeable on this contact."
-msgstr "Anti-saites nav rakstāmas šim kontaktam."
+msgstr "Antisaites nav rakstāmas šim kontaktam."
 
-#: backends/eds/lib/edsf-persona-store.vala:2339
+#: backends/eds/lib/edsf-persona-store.vala:2363
 #: folks/location-details.vala:135
 msgid "Location is not writeable on this contact."
 msgstr "Atrašanās vieta nav rakstāma šim kontaktam."
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2685
+#: backends/eds/lib/edsf-persona-store.vala:2709
 #, c-format
 msgid "Permission denied when creating new contact: %s"
-msgstr "Piekļuve liegta, veidojot kontaktu: %s"
+msgstr "Atļauja liegta, veidojot jaunu kontaktu: %s"
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2690
+#: backends/eds/lib/edsf-persona-store.vala:2714
 #, c-format
 msgid "Address book is offline and a new contact cannot be created: %s"
-msgstr "Adrešu grāmata ir bezsaistē un nevar izveidot jaunu: %s"
+msgstr "Adrešu grāmata ir bezsaistē, un jaunu kontaktu nevar izveidot: %s"
 
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error
 #. * message.
-#: backends/eds/lib/edsf-persona-store.vala:2699
+#: backends/eds/lib/edsf-persona-store.vala:2723
 #, c-format
 msgid "New contact is not writeable: %s"
 msgstr "Jaunais kontakts nav rakstāms: %s"
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2703
+#: backends/eds/lib/edsf-persona-store.vala:2727
 #, c-format
 msgid "Invalid value in contact: %s"
-msgstr "Nederīga vērtība kontaktam: %s"
+msgstr "Nederīga vērtība kontaktā: %s"
 
 #. Translators: the first parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2727
+#: backends/eds/lib/edsf-persona-store.vala:2751
 #, c-format
 msgid "Unknown error adding contact: %s"
 msgstr "Nezināma kļūda, pievienojot kontaktu: %s"
@@ -309,53 +310,53 @@ msgstr "Nezināma kļūda, pievienojot kontaktu: %s"
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error
 #. * message.
-#: backends/eds/lib/edsf-persona-store.vala:2760
+#: backends/eds/lib/edsf-persona-store.vala:2784
 #, c-format
 msgid "Property ‘%s’ is not writeable: %s"
-msgstr "Īpašība “%s” nav rakstāma — %s"
+msgstr "Īpašība „%s” nav rakstāma — %s"
 
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error
 #. * message.
-#: backends/eds/lib/edsf-persona-store.vala:2769
+#: backends/eds/lib/edsf-persona-store.vala:2793
 #, c-format
 msgid "Invalid value for property ‘%s’: %s"
-msgstr "Nederīga vērtība īpašībai “%s” — %s"
+msgstr "Nederīga vērtība īpašībai „%s” — %s"
 
 #. Translators: the first parameter is a non-human-readable
 #. * property name and the second parameter is an error message.
-#: backends/eds/lib/edsf-persona-store.vala:2795
+#: backends/eds/lib/edsf-persona-store.vala:2819
 #, c-format
 msgid "Unknown error setting property ‘%s’: %s"
-msgstr "Nezināma kļūda, iestatot īpašību “%s” — %s"
+msgstr "Nezināma kļūda, iestatot īpašību „%s” — %s"
 
 #. Translators: the first parameter is a filename, and
 #. * the second is an error message.
 #: backends/key-file/kf-persona-store.vala:235
 #, c-format
 msgid "The relationship key file ‘%s’ could not be loaded: %s"
-msgstr "Attiecību atslēgu datni “%s” neizdevās ielādēt — %s"
+msgstr "Attiecību atslēgu datni „%s” neizdevās ielādēt — %s"
 
 #. Translators: the first parameter is a path, and the
 #. * second is an error message.
 #: backends/key-file/kf-persona-store.vala:257
 #, c-format
 msgid "The relationship key file directory ‘%s’ could not be created: %s"
-msgstr "Neizdevās izveidot attiecību atslēgas datnes direktoriju “%s” — %s"
+msgstr "Neizdevās izveidot attiecību atslēgu datnes mapi „%s” — %s"
 
 #. Translators: the first parameter is a filename, and
 #. * the second is an error message.
 #: backends/key-file/kf-persona-store.vala:281
 #, c-format
 msgid "The relationship key file ‘%s’ could not be created: %s"
-msgstr "Neizdevās izveidot attiecību atslēgas datni “%s” — %s"
+msgstr "Neizdevās izveidot attiecību atslēgu datni „%s” — %s"
 
 #. Translators: the first parameter is a filename, the second is
 #. * an error message.
 #: backends/key-file/kf-persona-store.vala:483
 #, c-format
 msgid "Could not write updated key file ‘%s’: %s"
-msgstr "Neizdevās ierakstīt atjaunināto atslēgas datni “%s” — %s"
+msgstr "Neizdevās ierakstīt atjaunināto atslēgu datni „%s” — %s"
 
 #. Translators: this is an error message for if the user
 #. * provides an invalid IM address. The first parameter is
@@ -365,63 +366,64 @@ msgstr "Neizdevās ierakstīt atjaunināto atslēgas datni “%s” — %s"
 #: backends/key-file/kf-persona.vala:176
 #, c-format
 msgid "Invalid IM address ‘%s’ for protocol ‘%s’: %s"
-msgstr "Nederīga TZ adrese “%s” protokolam “%s” — %s"
+msgstr "Nederīga TZ adrese „%s” protokolam „%s” — %s"
 
 #. Translators: the parameter is an error message.
 #: backends/key-file/kf-persona.vala:508
 #, c-format
 msgid "Couldn’t load data from key file: %s"
-msgstr "Neizdevās ielādēt datus no atslēgas datnes — %s"
+msgstr "Neizdevās ielādēt datus no atslēgu datnes — %s"
 
 #: backends/ofono/ofono-backend.vala:196
 msgid ""
 "No oFono object manager running, so the oFono backend will be inactive. "
 "Either oFono isn’t installed or the service can’t be started."
 msgstr ""
-"Pašlaik darbojas oFono objektu pārvaldnieks, tāpēc oFono būs neaktīvs. Vai "
-"nu oFono nav instalēts, vai arī pakalpojumu nevar palaist.\t"
+"Nedarbojas oFono objektu pārvaldnieks, tāpēc oFono aizmugursistēma būs "
+"neaktīva. Vai nu oFono nav instalēts, vai arī pakalpojumu nevar palaist."
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1264
+#: backends/telepathy/lib/tpf-persona-store.vala:1263
 msgid "Telepathy contacts representing the local user may not be removed."
-msgstr "Nevar izņemt Telepathy kontaktus, kuri pārstāv lokālo lietotāju."
+msgstr "Nevar noņemt Telepathy kontaktus, kuri pārstāv lokālo lietotāju."
 
 #. Translators: the parameter is an error message.
-#: backends/telepathy/lib/tpf-persona-store.vala:1275
+#: backends/telepathy/lib/tpf-persona-store.vala:1274
 #, c-format
 msgid "Failed to remove a persona from store: %s"
-msgstr "Neizdevās izņemt personu no krātuves — %s"
+msgstr "Neizdevās noņemt personu no krātuves — %s"
 
 #. Translators: the first two parameters are store identifiers and
 #. * the third is a contact identifier.
-#: backends/telepathy/lib/tpf-persona-store.vala:1310
+#: backends/telepathy/lib/tpf-persona-store.vala:1309
 #, c-format
 msgid ""
 "Persona store (%s, %s) requires the following details:\n"
 "    contact (provided: ‘%s’)\n"
 msgstr ""
-"Personas krātuvei (%s, %s) ir nepieciešamas sekojošā informācija:\n"
-"    kontakts (nodrošināts — “%s”)\n"
+"Personas krātuvei (%s, %s) ir nepieciešama šāda informācija:\n"
+"    kontakts (nodrošināts — „%s”)\n"
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1325
+#: backends/telepathy/lib/tpf-persona-store.vala:1324
 msgid "Cannot create a new Telepathy contact while offline."
-msgstr "Nevar izveidot jaunu Telepathy kontaktu, kamēr atrodas bezsaistē."
+msgstr "Bezsaistē nevar izveidot jaunu Telepathy kontaktu."
 
 #. Translators: the parameter is an error message.
-#: backends/telepathy/lib/tpf-persona-store.vala:1343
+#: backends/telepathy/lib/tpf-persona-store.vala:1342
 #, c-format
 msgid "Failed to add a persona from details: %s"
-msgstr "Neizdevās pievienot personu no informācijas — %s"
+msgstr "Neizdevās pievienot personu pēc sniegtās informācijas — %s"
 
 #. Translators: "telepathy-logger" is the name of an application,
 #. * and should not be translated.
-#: backends/telepathy/lib/tpf-persona-store.vala:1363
+#: backends/telepathy/lib/tpf-persona-store.vala:1362
 msgid ""
 "Failed to change favorite without a connection to the telepathy-logger "
 "service."
 msgstr ""
-"Neizdevās izmainīt iecienīto bez savienojuma ar telepathy-logger servisu."
+"Bez savienojuma ar telepathy-logger pakalpojumu neizdevās mainīt izlases "
+"statusu."
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1369
+#: backends/telepathy/lib/tpf-persona-store.vala:1368
 msgid ""
 "Failed to change favorite status of Telepathy Persona because it has no "
 "attached TpContact."
@@ -430,22 +432,24 @@ msgstr ""
 "pievienota TpContact."
 
 #. Translators: the parameter is a contact identifier.
-#: backends/telepathy/lib/tpf-persona-store.vala:1387
+#: backends/telepathy/lib/tpf-persona-store.vala:1386
 #, c-format
 msgid "Failed to change favorite status for Telepathy contact ‘%s’."
-msgstr "Neizdevās izmainīt iecienītā statusu Telepathy kontaktam “%s”."
+msgstr "Neizdevās izmainīt iecienītā statusu Telepathy kontaktam „%s”."
 
 #. Translators: the parameter is an error message.
-#: backends/telepathy/lib/tpf-persona-store.vala:1419
+#: backends/telepathy/lib/tpf-persona-store.vala:1418
 #, c-format
 msgid "Failed to change contact’s alias: %s"
 msgstr "Neizdevās izmainīt kontakta segvārdu — %s"
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1500
+#: backends/telepathy/lib/tpf-persona-store.vala:1499
 msgid "Extended information may only be set on the user’s Telepathy contact."
-msgstr "Paplašinātu informāciju var iestatīt tikai Telepathy kontaktiem."
+msgstr ""
+"Paplašināto informāciju var iestatīt tikai lietotāja paša Telepathy "
+"kontaktam."
 
-#: backends/telepathy/lib/tpf-persona-store.vala:1529
+#: backends/telepathy/lib/tpf-persona-store.vala:1528
 msgid ""
 "Extended information cannot be written because the store is disconnected."
 msgstr "Paplašināto informāciju nevar ierakstīt, jo krātuve ir atvienota."
@@ -475,7 +479,7 @@ msgstr "Segvārds nav rakstāms šim kontaktam."
 #: folks/backend-store.vala:655
 #, c-format
 msgid "Error listing contents of folder ‘%s’: %s"
-msgstr "Kļūda, uzskaitot mapes “%s” saturu — %s"
+msgstr "Kļūda, uzskaitot mapes „%s” saturu — %s"
 
 #. Translators: the first parameter is a folder path and the second
 #. * is an error message.
@@ -483,23 +487,23 @@ msgstr "Kļūda, uzskaitot mapes “%s” saturu — %s"
 #, c-format
 msgid "Error querying info for target ‘%s’ of symlink ‘%s’: %s"
 msgstr ""
-"Kļūda, vaicājot informāciju par mērķi “%s” no simboliskās saites “%s”: %s"
+"Kļūda, vaicājot informāciju par mērķi „%s” no simboliskās saites „%s”: %s"
 
 #. Translators: the parameter is a filename.
 #: folks/backend-store.vala:824
 #, c-format
 msgid "File or directory ‘%s’ does not exist."
-msgstr "Datne vai direktorijs “%s” neeksistē."
+msgstr "Datne vai mape „%s” neeksistē."
 
 #. Translators: the parameter is a filename.
 #: folks/backend-store.vala:830
 #, c-format
 msgid "Failed to get content type for ‘%s’."
-msgstr "Neizdevās iegūt satura tipu “%s”·"
+msgstr "Neizdevās iegūt „%s” satura tipu."
 
 #: folks/birthday-details.vala:93
 msgid "Birthday event ID is not writeable on this contact."
-msgstr "Dzimšanas dienas ID nav rakstāms šim kontaktam."
+msgstr "Dzimšanas dienas notikuma ID nav rakstāms šim kontaktam."
 
 #: folks/extended-info.vala:133 folks/extended-info.vala:149
 msgid "Extended fields are not writeable on this contact."
@@ -514,31 +518,31 @@ msgstr "Iecienītā statuss nav rakstāms šim kontaktam."
 #: folks/im-details.vala:214 folks/im-details.vala:241
 #, c-format
 msgid "The IM address ‘%s’ could not be understood."
-msgstr "TZ adresi “%s” neizdevās atpazīt."
+msgstr "TZ adresi „%s” neizdevās atpazīt."
 
 #. Translators: the first parameter is a persona store identifier
 #. * and the second is an error message.
 #: folks/individual-aggregator.vala:1052
 #, c-format
 msgid "Error preparing persona store ‘%s’: %s"
-msgstr "Kļūda, sagatavojot personas krātuvi “%s” — %s"
+msgstr "Kļūda, sagatavojot personas krātuvi „%s” — %s"
 
 #. Translators: the parameter is a property name.
 #: folks/individual-aggregator.vala:1283 folks/individual-aggregator.vala:1556
 #, c-format
 msgid "Unknown property ‘%s’ in linkable property list."
-msgstr "Nezināma īpašība “%s” saistīto īpašību sarakstā."
+msgstr "Nezināma īpašība „%s” saistīto īpašību sarakstā."
 
 #. Translators: the first parameter is a store identifier
 #. * and the second parameter is an error message.
 #: folks/individual-aggregator.vala:2042
 #, c-format
 msgid "Failed to add contact for persona store ID ‘%s’: %s"
-msgstr "Neizdevās pievienot kontaktu personas krātuves ID “%s” — %s"
+msgstr "Neizdevās pievienot kontaktu personas krātuves ID „%s” — %s"
 
 #: folks/individual-aggregator.vala:2169
 msgid "Anti-links can’t be removed between personas being linked."
-msgstr "Anti-saites nevar izņemt starp savienotajām personām."
+msgstr "Antisaites nevar noņemt starp personām, kuras tiek sasaistītas."
 
 #: folks/individual-aggregator.vala:2493
 msgid "Can’t add personas with no primary store."
@@ -550,7 +554,7 @@ msgid ""
 "Persona store ‘%s:%s’ is configured as primary, but could not be found or "
 "failed to load."
 msgstr ""
-"Personu krātuve “%s:%s” ir konfigurēta kā primārā, bet to neizdevās atrast "
+"Personu krātuve „%s:%s” ir konfigurēta kā primārā, bet to neizdevās atrast "
 "vai ielādēt."
 
 #: folks/individual-aggregator.vala:2495
@@ -559,20 +563,20 @@ msgid ""
 "Check the relevant service is running, or change the default store in that "
 "service or using the ‘%s’ GSettings key."
 msgstr ""
-"Pārbaudiet, vai atbilstošais serviss strādā vai nomainiet noklusējuma "
-"krātuvi tajā servisā, vai izmanto “%s” GSettings atslēgu."
+"Pārbaudiet, vai atbilstošais pakalpojums darbojas, vai nomainiet noklusējuma "
+"krātuvi šajā pakalpojumā vai ar GSettings atslēgu „%s”."
 
 #: folks/individual-aggregator.vala:2504
 #, c-format
 msgid "Can’t write to requested property (‘%s’) of the writeable store."
-msgstr "Nevar ierakstīt pieprasīto īpašību (“%s”) no rakstāmas krātuves."
+msgstr "Nevar ierakstīt pieprasīto rakstāmās krātuves īpašību („%s”)."
 
 #: folks/individual.vala:217 folks/individual.vala:404
 #: folks/individual.vala:513 folks/individual.vala:764
 #: folks/individual.vala:842 folks/individual.vala:1060
 #, c-format
 msgid "Failed to change property ‘%s’: No suitable personas were found."
-msgstr "Neizdevās mainīt īpašību “%s” — netika atrasta piemērotas personas."
+msgstr "Neizdevās mainīt īpašību „%s” — netika atrastas piemērotas personas."
 
 #. Translators: This is the default name for an Individual
 #. * when displayed in the UI if no personal details are available
@@ -619,7 +623,6 @@ msgstr "Nenosaukta persona"
 #. * If you need additional placeholders with other information or
 #. * punctuation, please file a bug against libfolks:
 #. *   https://gitlab.gnome.org/GNOME/folks/issues
-#.
 #: folks/name-details.vala:268
 msgid "%g%t%m%t%f"
 msgstr "%g%t%m%t%f"
@@ -634,9 +637,9 @@ msgid ""
 "linking data in). The type ID of the store may optionally be prepended, "
 "separated by a colon. For example: ‘eds:system-address-book’ or ‘key-file’."
 msgstr ""
-"Personas krātuves ID, kuru folks jāizmanto kā primāro (piemēram, lai "
-"saglabātu saistīto kontaktu datus). Krātuves ID pēc vajadzības var atdalīt "
-"ar kolu. Piemēram: “eds:system-address-book” vai “key-file”."
+"Personu krātuves ID, kas folks jāizmanto kā primārā (t. i., kurā glabāt "
+"sasaistes datus). Pēc izvēles priekšā var norādīt krātuves tipa ID, atdalot "
+"to ar kolu. Piemēram: „eds:system-address-book” vai „key-file”."
 
 #: folks/postal-address-details.vala:232
 #, c-format
@@ -678,7 +681,7 @@ msgstr "Slēpts"
 #: folks/role-details.vala:151
 #, c-format
 msgid "Title: %s, Organisation: %s, Role: %s"
-msgstr "Nosaukums: %s, organizācija: %s, loma: %s"
+msgstr "Amats: %s, organizācija: %s, loma: %s"
 
 #. Translators: the parameter is a filename.
 #: tools/import-pidgin.vala:49
@@ -703,7 +706,7 @@ msgstr "Datne %s nav lasāma."
 #: tools/import-pidgin.vala:82
 #, c-format
 msgid "The Pidgin buddy list file ‘%s’ could not be loaded."
-msgstr "Neizdevās ielādēt Pidgin draugu saraksta datni “%s”."
+msgstr "Neizdevās ielādēt Pidgin draugu saraksta datni „%s”."
 
 #. Translators: the parameter is a filename.
 #: tools/import-pidgin.vala:97
@@ -712,7 +715,7 @@ msgid ""
 "The Pidgin buddy list file ‘%s’ could not be loaded: the root element could "
 "not be found or was not recognized."
 msgstr ""
-"Neizdevās ielādēt Pidgin draugu saraksta datni “%s” — neizdevās atrast "
+"Neizdevās ielādēt Pidgin draugu saraksta datni „%s” — neizdevās atrast "
 "saknes elementu vai arī tas netika atpazīts."
 
 #. Translators: the first parameter is the number of buddies which
@@ -721,16 +724,16 @@ msgstr ""
 #, c-format
 msgid "Imported %u buddy from ‘%s’."
 msgid_plural "Imported %u buddies from ‘%s’."
-msgstr[0] "Importēts %u draugs no “%s”."
-msgstr[1] "Importēti %u draugi no “%s”·"
-msgstr[2] "Importēti %u draugu no “%s”·"
+msgstr[0] "Importēti %u draugu no „%s”."
+msgstr[1] "Importēts %u draugs no „%s”."
+msgstr[2] "Importēti %u draugi no „%s”."
 
 #. Translators: the first parameter is a persona identifier,
 #. * and the second is an error message.
 #: tools/import-pidgin.vala:164
 #, c-format
 msgid "Error changing group of contact ‘%s’: %s"
-msgstr "Kļūda, mainot kontaktu grupu “%s” — %s"
+msgstr "Kļūda, mainot kontakta „%s” grupu — %s"
 
 #. Translators: the parameter is the buddy's IM address.
 #: tools/import-pidgin.vala:221
@@ -739,7 +742,7 @@ msgid ""
 "Ignoring buddy with no alias and only one IM address:\n"
 "%s"
 msgstr ""
-"Ignorē draugu bez segvārda un tikai vienu TZ adresi:\n"
+"Ignorē draugu bez segvārda un ar tikai vienu TZ adresi:\n"
 "%s"
 
 #: tools/import-pidgin.vala:244
@@ -749,7 +752,7 @@ msgid ""
 "%s\n"
 "Error: %s\n"
 msgstr ""
-"Neizdevās izveidot jaunu kontaktu draugam ar segvārdu “%s” un TZ adresēm:\n"
+"Neizdevās izveidot jaunu kontaktu draugam ar segvārdu „%s” un TZ adresēm:\n"
 "%s\n"
 "Kļūda — %s\n"
 
@@ -762,20 +765,21 @@ msgid ""
 "Created contact ‘%s’ for buddy with alias ‘%s’ and IM addresses:\n"
 "%s"
 msgstr ""
-"Izveidots kontakts “%s” draugam ar segvārdu “%s” un TZ adresēm:\n"
+"Izveidots kontakts „%s” draugam ar segvārdu „%s” un TZ adresēm:\n"
 "%s"
 
 #: tools/import.vala:44
 msgid "Source backend name (default: ‘pidgin’)"
-msgstr "Avota aizmugures nosaukums (noklusējums — “pidgin”)"
+msgstr "Avota aizmugursistēmas nosaukums (noklusējums — „pidgin”)"
 
 #: tools/import.vala:47
 msgid "Source filename (default: specific to source backend)"
-msgstr "Avota datnes nosaukums (noklusējums — specifisks aizmugures avotam)"
+msgstr ""
+"Avota datnes nosaukums (noklusējums — atkarīgs no avota aizmugursistēmas)"
 
 #: tools/import.vala:58
 msgid "— import meta-contact information to libfolks"
-msgstr "— importēt meta-kontakta informāciju libfolks"
+msgstr "— importēt metakontaktu informāciju libfolks"
 
 #. Translators: the parameter is an error message.
 #: tools/import.vala:68
@@ -787,33 +791,33 @@ msgstr "Neizdevās parsēt komandrindas opcijas — %s"
 #: tools/import.vala:109
 #, c-format
 msgid "Couldn’t load the backends: %s"
-msgstr "Neizdevās ielādēt aizmugures — %s"
+msgstr "Neizdevās ielādēt aizmugursistēmas — %s"
 
 #. Translators: the parameter is a backend identifier.
 #: tools/import.vala:120
 #, c-format
 msgid "Couldn’t load the ‘%s’ backend."
-msgstr "Neizdevās ielādēt “%s” aizmuguri."
+msgstr "Neizdevās ielādēt aizmugursistēmu „%s”."
 
 #. Translators: the first parameter is a backend identifier and the
 #. * second parameter is an error message.
 #: tools/import.vala:133
 #, c-format
 msgid "Couldn’t prepare the ‘%s’ backend: %s"
-msgstr "Neizdevās sagatavot “%s” aizmuguri — %s"
+msgstr "Neizdevās sagatavot aizmugursistēmu „%s” — %s"
 
 #. Translators: the parameter is a backend identifier.
 #: tools/import.vala:146
 #, c-format
 msgid "Couldn’t load the ‘%s’ backend’s persona store."
-msgstr "Neizdevās ielādēt “%s” aizmugures personas krātuvi."
+msgstr "Neizdevās ielādēt aizmugursistēmas „%s” personu krātuvi."
 
 #. Translators: the first parameter is a backend identifier and the
 #. * second parameter is an error message.
 #: tools/import.vala:167
 #, c-format
 msgid "Couldn’t prepare the ‘%s’ backend’s persona store: %s"
-msgstr "Neizdevās sagatavot “%s” aizmugures personas krātuvi — %s"
+msgstr "Neizdevās sagatavot aizmugursistēmas „%s” personu krātuvi — %s"
 
 #. Translators: the parameter is an error message.
 #: tools/import.vala:185
@@ -828,27 +832,5 @@ msgid ""
 "Unrecognized source backend name ‘%s’. ‘%s’ is currently the only supported "
 "source backend."
 msgstr ""
-"Neatpazīts avota aizmugures nosaukums “%s”. “%s” pašlaik ir vienīgā "
-"atbalstītā avota aizmugure."
-
-#, c-format
-#~ msgid "Couldn’t prepare libsocialweb service: %s"
-#~ msgstr "Neizdevās sagatavot libsocialweb servisu — %s"
-
-#~ msgid "No capabilities were found."
-#~ msgstr "Netika atrastas iespējas."
-
-#~ msgid "No contacts capability was found."
-#~ msgstr "Netika atrastas kontakta iespējas."
-
-#~ msgid "Error opening contacts view."
-#~ msgstr "Kļūda, atverot kontaktu skatu."
-
-#, c-format
-#~| msgid "Unrecognized parameter '%s' passed to persona store '%s'."
-#~ msgid "Unrecognized parameter ‘%s’ passed to persona store ‘%s’."
-#~ msgstr "Neatpazīts parametrs “%s” nodots personas krātuvei “%s”."
-
-#~ msgid "Can’t link personas with no primary store."
-#~ msgstr "Nevar savienot personas, kurām nav primārās krātuves."
-
+"Neatpazīts avota aizmugursistēmas nosaukums „%s”. „%s” pašlaik ir vienīgā "
+"atbalstītā avota aizmugursistēma."
